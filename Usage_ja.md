@@ -1,6 +1,6 @@
 line-gcal-bot の使い方
 
-[Read in english]()
+[[Read in english|Usage]]
 
 # 準備
 
