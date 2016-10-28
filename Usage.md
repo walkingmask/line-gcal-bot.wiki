@@ -1,6 +1,6 @@
 How to install and use line-gcal-bot.
 
-[Read in japanese]()
+[[Read in japanese|Usage_ja]]
 
 ## Prepare
 
