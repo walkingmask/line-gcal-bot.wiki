@@ -66,7 +66,7 @@ git clone https://github.com/walkingmask/line-gcal-bot.git
 goapp get -u google.golang.org/appengine
 goapp get -u golang.org/x/net/context
 goapp get -u github.com/joho/godotenv
-goapp get -u github.com/line/line-bot-sdk-go
+goapp get -u github.com/line/line-bot-sdk-go/linebot
 ```
 
 direnv によって，これらはプロジェクトのディレクトリ直下にインストールされます．
@@ -83,7 +83,7 @@ app/app.env.temp を app/app.env に名前を変更します．変更したら <
 
 # ローカルテスト
 
-正常に動作するか，まずはローカル環境でテストします．以下のコマンドを実行して "http://localhost:8080" へWebブラウザでアクセスしてください．
+正常に動作するか，まずはローカル環境でテストします．app/ にて以下のコマンドを実行して "http://localhost:8080" へWebブラウザでアクセスしてください．
 
 ```
 goapp serve
@@ -93,7 +93,7 @@ goapp serve
 
 # デプロイ
 
-GAE にデプロイします．
+GAE にデプロイします．app/ に移動して以下のコマンドを実行します．
 
 ```
 goapp deploy -application <プロジェクトID> -version 1
