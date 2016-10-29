@@ -4,7 +4,7 @@ line-gcal-bot の使い方
 
 # 準備
 
-## direnv, glide のインストール
+## direnv のインストール
 
 ローカル開発時の GOPATH を direnv で管理しているので，インストールしておきます．macos であれば brew で簡単に入れることができます．
 
@@ -58,15 +58,15 @@ brew install app-engine-go-64
 git clone https://github.com/walkingmask/line-gcal-bot.git
 ```
 
-クローンしたら，/app ディレクトリへ移動します．この時，direnv がエラーを吐いてないか気をつけて下さい．
+クローンしたら，/app ディレクトリへ移動します．この時，direnv がエラーを吐いていれば指示に従って下さい．
 
 ## go の依存ライブラリのインストール
 
 ```
-go get -u google.golang.org/appengine
-go get -u golang.org/x/net/context
-go get -u github.com/joho/godotenv
-go get -u github.com/line/line-bot-sdk-go
+goapp get -u google.golang.org/appengine
+goapp get -u golang.org/x/net/context
+goapp get -u github.com/joho/godotenv
+goapp get -u github.com/line/line-bot-sdk-go
 ```
 
 direnv によって，これらはプロジェクトのディレクトリ直下にインストールされます．
